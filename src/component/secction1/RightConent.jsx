@@ -12,9 +12,6 @@ function RightConent({users}) {
        <RightCard key={index}  id={index} users={item}/>  
       //  {console.log(users);}
       ))}
-       {/* <RightCard/>
-       <RightCard/>
-       <RightCard/> */}
     </div>
   )
 }
